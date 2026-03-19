@@ -1,0 +1,12 @@
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+/tmp/
+*.log
+
+# Project specific
+assets/ortmanstrategies_current_site_*.webp
+assets/hero_background_*.png
